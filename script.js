@@ -60,6 +60,22 @@
     showSelection();
   });
 
+  const meshPreview = document.querySelector('.mesh-preview');
+  const meshToggle = document.querySelector('.mesh-toggle');
+  const meshImage = meshPreview.querySelector('img');
+  const screenshot = meshImage.src;
+  const animation = meshPreview.href;
+
+  function showMeshDemo(play) {
+    meshImage.src = play ? animation : screenshot;
+    meshPreview.href = meshImage.src;
+    meshToggle.textContent = play ? 'Mostrar captura' : 'Ver GIF de 24 s';
+  }
+
+  showMeshDemo(!window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  meshToggle.hidden = false;
+  meshToggle.addEventListener('click', () => showMeshDemo(meshImage.src !== animation));
+
   // Project filters
   const filterChips = Array.from(document.querySelectorAll('.f-chip'));
   const workCards = Array.from(document.querySelectorAll('.work-card'));

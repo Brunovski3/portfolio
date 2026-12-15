@@ -85,7 +85,7 @@
           </div>
 
           <div class="hero-details stagger-3">
-            <p>Faço Ciência da Computação e trabalho com infraestrutura na <strong>CCM Tecnologia</strong>, onde construí a plataforma interna de deploy. Fora do trabalho, mantenho o Omarchy Mesh e desenvolvo projetos open source.</p>
+            <p>Estudo Ciência da Computação e trabalho com infraestrutura na <strong>CCM Tecnologia</strong>. Lá, construí a plataforma que os times usam pra publicar as aplicações pelo Git.</p>
 
             <div class="hero-cta-row">
               <a class="btn-dark" href="#experiencia">Ver experiência</a>
@@ -95,6 +95,11 @@
         </div>
 
         <!-- Social & 4-Metric Editorial Strip -->
+        <div class="about">
+          <h2>Sobre mim</h2>
+          <p>Uso Linux no dia a dia e mantenho um homelab onde testo o que estou estudando. O <a href="https://github.com/Brunovski3/omarchy-mesh">Omarchy Mesh</a> nasceu de um incômodo aqui na minha mesa. Queria usar o mesmo teclado e mouse no desktop e no notebook e poder copiar um texto em um e colar no outro.</p>
+        </div>
+
         <div class="hero-ledger stagger-4">
           <div class="ledger-bar">
             <span class="ledger-status">Aberto a oportunidades e colaborações</span>
@@ -195,11 +200,33 @@
         </div>
 
         <div class="work-grid">
+          <article class="work-card" data-category="linux">
+            <div class="work-stage">
+              <div class="stage-meta">
+                <time datetime="2026-12">No GitHub desde dez/2026</time>
+                <button type="button" class="mesh-toggle" hidden>Mostrar captura</button>
+              </div>
+              <a class="mesh-preview" href="mesh-demo.gif" target="_blank" rel="noopener" aria-label="Ampliar prévia do Omarchy Mesh">
+                <img src="omarchy-mesh.png" width="1040" height="585" alt="Demonstração do Omarchy Mesh entre um desktop e um notebook">
+              </a>
+            </div>
+            <div class="work-info">
+              <div class="work-title-row">
+                <h3>Omarchy Mesh</h3>
+                <div class="work-inline-links">
+                  <a href="https://github.com/Brunovski3/omarchy-mesh" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                  <a href="https://plugins.omarchy.org/plugin.html?id=bsantos.mesh#install" target="_blank" rel="noopener noreferrer">Catálogo ↗</a>
+                </div>
+              </div>
+              <p>Criei um plugin pra controlar dois computadores pela barra do Omarchy. Dá pra passar o mouse de uma tela pra outra e enviar texto, links e arquivos pela rede local ou pelo Tailscale.</p>
+            </div>
+          </article>
+
           <article class="work-card" data-category="ai infra">
             <div class="work-stage">
               <div class="stage-meta">
-                <span>LLMOps &amp; SRE</span>
-                <a class="stage-pill evaluation" href="https://github.com/Brunovski3/gemma4-incident-triage/blob/main/README.md#resultados-v5-vs-v6-em-logs-reais" target="_blank" rel="noopener noreferrer">88% de acerto no runbook · v6 ↗</a>
+                <time datetime="2026-11">No GitHub desde nov/2026</time>
+                <a class="evaluation" href="https://github.com/Brunovski3/gemma4-incident-triage/blob/main/README.md#resultados-v5-vs-v6-em-logs-reais" target="_blank" rel="noopener noreferrer">Ver avaliação ↗</a>
               </div>
               <div class="demo">
                 <label>
@@ -230,54 +257,24 @@ Failed to pull image "api:v2": not found</samp>
                   </div>
                 </div>
               </div>
-              <a class="stage-fab" href="https://github.com/Brunovski3/gemma4-incident-triage" target="_blank" rel="noopener noreferrer" aria-label="Abrir Gemma 4 Incident Triage no GitHub">↗</a>
             </div>
             <div class="work-info">
               <div class="work-title-row">
                 <h3>Gemma 4 E2B — Incident Triage</h3>
                 <div class="work-inline-links">
+                  <a href="https://github.com/Brunovski3/gemma4-incident-triage/blob/HEAD/arquitetura.png" target="_blank" rel="noopener noreferrer">Diagrama ↗</a>
                   <a href="https://github.com/Brunovski3/gemma4-incident-triage" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
                   <a href="https://huggingface.co/Brunovski/gemma4-e2b-incident-triage" target="_blank" rel="noopener noreferrer">Hugging Face ↗</a>
                 </div>
               </div>
-              <p>Ajustei o Gemma 4 E2B em uma RTX 4060 para triar logs de Kubernetes, Traefik e PostgreSQL e sugerir causa, severidade e runbook em JSON. Na avaliação do projeto, a escolha correta do runbook passou de 53% na v5 para 88% na v6. A v6 também acertou a severidade em 94% dos casos.</p>
-              <div class="work-tags">
-                <span>Python</span><span>QLoRA 4-bit</span><span>Gemma 4</span><span>SRE</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="work-card" data-category="linux">
-            <div class="work-stage">
-              <div class="stage-meta">
-                <span>Open source · Wayland</span>
-                <span class="stage-pill">Catálogo Oficial</span>
-              </div>
-              <a class="mesh-preview" href="omarchy-mesh.png" target="_blank" rel="noopener" aria-label="Ampliar captura do Omarchy Mesh">
-                <img src="omarchy-mesh.png" width="1260" height="720" alt="Configuração da conexão, dispositivos pareados e posição das telas no Omarchy Mesh">
-              </a>
-              <a class="stage-fab" href="https://github.com/Brunovski3/omarchy-mesh" target="_blank" rel="noopener noreferrer" aria-label="Abrir Omarchy Mesh no GitHub">↗</a>
-            </div>
-            <div class="work-info">
-              <div class="work-title-row">
-                <h3>Omarchy Mesh</h3>
-                <div class="work-inline-links">
-                  <a href="https://github.com/Brunovski3/omarchy-mesh" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-                  <a href="https://plugins.omarchy.org/plugin.html?id=bsantos.mesh#install" target="_blank" rel="noopener noreferrer">Catálogo ↗</a>
-                </div>
-              </div>
-              <p>Plugin oficial (<code>bsantos.mesh</code>) para compartilhar teclado, mouse e área de transferência entre computadores direto pela barra do Omarchy via LAN ou Tailscale, com wizard de primeiro uso, 50 testes automatizados e atualização segura.</p>
-              <div class="work-tags">
-                <span>Python</span><span>QML / Qt Quick</span><span>Wayland</span><span>Tailscale</span>
-              </div>
+              <p>Ajustei o Gemma 4 em uma RTX 4060 pra ler logs de Kubernetes, Traefik e PostgreSQL. Nos testes do projeto, a v5 indicou o runbook certo em 53% dos casos. Na v6, o acerto subiu pra 88%.</p>
             </div>
           </article>
 
           <article class="work-card" data-category="ai infra">
             <div class="work-stage">
               <div class="stage-meta">
-                <span>MCP &amp; Observabilidade</span>
-                <span class="stage-pill">Open Source</span>
+                <time datetime="2026-11">No GitHub desde nov/2026</time>
               </div>
               <div class="demo">
                 <label>
@@ -306,7 +303,6 @@ Identifique quais volumes e logs cresceram desde a última coleta.</pre>
                   </div>
                 </div>
               </div>
-              <a class="stage-fab" href="https://github.com/Brunovski3/mcp-ops-kb" target="_blank" rel="noopener noreferrer" aria-label="Abrir MCP Ops KB no GitHub">↗</a>
             </div>
             <div class="work-info">
               <div class="work-title-row">
@@ -315,18 +311,14 @@ Identifique quais volumes e logs cresceram desde a última coleta.</pre>
                   <a href="https://github.com/Brunovski3/mcp-ops-kb" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
                 </div>
               </div>
-              <p>Servidor Model Context Protocol estritamente read-only em Python que cruza telemetria viva (Prometheus e Komodo Core) com busca léxica BM25 sobre runbooks Markdown para acelerar investigação de incidentes.</p>
-              <div class="work-tags">
-                <span>Python</span><span>MCP</span><span>Prometheus</span><span>BM25</span>
-              </div>
+              <p>Quando um alerta chega, quero ver o que mudou no serviço e qual procedimento seguir. Criei um servidor MCP em Python que consulta Prometheus e Komodo e busca o runbook mais relevante nos arquivos Markdown. O acesso é só de leitura.</p>
             </div>
           </article>
 
           <article class="work-card" data-category="infra">
             <div class="work-stage">
               <div class="stage-meta">
-                <span>Kubernetes · Zero trust</span>
-                <span class="stage-pill">Host único</span>
+                <time datetime="2026-11">No GitHub desde nov/2026</time>
               </div>
               <div class="demo">
                 <label>
@@ -354,27 +346,23 @@ Identifique quais volumes e logs cresceram desde a última coleta.</pre>
                   </div>
                 </div>
               </div>
-              <a class="stage-fab" href="https://github.com/Brunovski3/k3s-oci-zero-trust" target="_blank" rel="noopener noreferrer" aria-label="Abrir K3s OCI Zero-Trust no GitHub">↗</a>
             </div>
             <div class="work-info">
               <div class="work-title-row">
                 <h3>K3s OCI Zero-Trust</h3>
                 <div class="work-inline-links">
+                  <a href="https://github.com/Brunovski3/k3s-oci-zero-trust/blob/HEAD/docs/arquitetura.jpg" target="_blank" rel="noopener noreferrer">Diagrama ↗</a>
                   <a href="https://github.com/Brunovski3/k3s-oci-zero-trust" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
                 </div>
               </div>
-              <p>Montei um laboratório K3s em uma VM da Oracle Cloud, com o servidor via systemd e dois workers em containers no mesmo host. O acesso ao Keycloak passa pela rede privada do Tailscale.</p>
-              <div class="work-tags">
-                <span>Kubernetes (K3s)</span><span>OCI</span><span>Tailscale</span><span>Helm</span>
-              </div>
+              <p>Usei uma única VM na Oracle Cloud pra montar meu laboratório K3s. O servidor roda via systemd e os dois workers ficam em containers. Acesso o Keycloak pela rede privada do Tailscale.</p>
             </div>
           </article>
 
           <article class="work-card" data-category="infra">
             <div class="work-stage">
               <div class="stage-meta">
-                <span>Engenharia de plataforma</span>
-                <span class="stage-pill">Managed Mode</span>
+                <time datetime="2026-08">No GitHub desde ago/2026</time>
               </div>
               <div class="demo">
                 <label>
@@ -400,27 +388,23 @@ Identifique quais volumes e logs cresceram desde a última coleta.</pre>
                   </div>
                 </div>
               </div>
-              <a class="stage-fab" href="https://github.com/Brunovski3/komodo-gitops" target="_blank" rel="noopener noreferrer" aria-label="Abrir Komodo GitOps no GitHub">↗</a>
             </div>
             <div class="work-info">
               <div class="work-title-row">
                 <h3>Komodo GitOps</h3>
                 <div class="work-inline-links">
+                  <a href="https://github.com/Brunovski3/komodo-gitops/blob/HEAD/docs/arquitetura.png" target="_blank" rel="noopener noreferrer">Diagrama ↗</a>
                   <a href="https://github.com/Brunovski3/komodo-gitops" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
                 </div>
               </div>
-              <p>Arquitetura completa de infraestrutura em VPS orientada a GitOps: borda protegida por Cloudflare e Traefik, deploys contínuos orquestrados pelo Komodo (IDP), GitHub runner próprio e plano de controle privado.</p>
-              <div class="work-tags">
-                <span>Komodo</span><span>Traefik</span><span>Cloudflare</span><span>GitOps</span>
-              </div>
+              <p>Montei essa estrutura na minha VPS pra gerenciar as stacks de Docker Compose pelo Git. O Komodo mostra o que mudou antes do deploy. Se edito uma stack pelo painel, a alteração volta pro repositório como commit.</p>
             </div>
           </article>
 
           <article class="work-card" data-category="infra">
             <div class="work-stage">
               <div class="stage-meta">
-                <span>IaC &amp; FinOps</span>
-                <span class="stage-pill">kubeadm</span>
+                <time datetime="2026-09">No GitHub desde set/2026</time>
               </div>
               <div class="demo">
                 <label>
@@ -448,7 +432,6 @@ timezone = var.shutdown_timezone
                   </div>
                 </div>
               </div>
-              <a class="stage-fab" href="https://github.com/Brunovski3/k8s-azure-tf" target="_blank" rel="noopener noreferrer" aria-label="Abrir K8s Azure Terraform no GitHub">↗</a>
             </div>
             <div class="work-info">
               <div class="work-title-row">
@@ -457,10 +440,7 @@ timezone = var.shutdown_timezone
                   <a href="https://github.com/Brunovski3/k8s-azure-tf" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
                 </div>
               </div>
-              <p>Provisionamento declarativo de cluster Kubernetes (kubeadm, 3 nós) na Microsoft Azure com VNet isolada, NSGs restritivos, inicialização automatizada por cloud-init e desligamento diário para economia de custos.</p>
-              <div class="work-tags">
-                <span>Terraform</span><span>Kubernetes</span><span>Azure</span><span>FinOps</span>
-              </div>
+              <p>Usei Terraform pra montar um cluster Kubernetes de três nós na Azure e praticar com o kubeadm. Configurei as VMs pra desligarem às 23h, caso eu esqueça o laboratório ligado.</p>
             </div>
           </article>
         </div>
@@ -478,35 +458,7 @@ timezone = var.shutdown_timezone
           </div>
         </div>
 
-        <div class="ambassador-showcase">
-          <div class="amb-main">
-            <div class="amb-pill">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M12 2C12.4 7.2 16.8 11.6 22 12C16.8 12.4 12.4 16.8 12 22C11.6 16.8 7.2 12.4 2 12C7.2 11.6 11.6 7.2 12 2Z"></path>
-              </svg>
-              <span>GOOGLE GEMINI · CAMPUS AMBASSADOR 2026</span>
-            </div>
-
-            <h3>Representante Oficial Google Gemini no Campus</h3>
-            <p class="amb-campus">Centro Universitário Barão de Mauá · Google for Education / Amplifica</p>
-            <p class="amb-desc">
-              Selecionado para representar o ecossistema <strong>Google Gemini</strong> dentro da universidade, aproximando estudantes de computação do uso técnico e responsável de IA generativa — de engenharia de contexto e apoio a código até a conexão prática com modelos abertos da família <strong>Gemma</strong> aplicados a operações e SRE.
-            </p>
-          </div>
-
-          <div class="amb-cards">
-            <div class="amb-mini">
-              <span>01 · ABORDAGEM</span>
-              <strong>IA aplicada à engenharia, sem hype</strong>
-              <p>Foco em uso real para síntese técnica, depuração, automação e validação crítica de saídas.</p>
-            </div>
-            <div class="amb-mini">
-              <span>02 · MULTIPLICAÇÃO</span>
-              <strong>Trajetória contínua de ensino</strong>
-              <p>Soma-se à experiência como instrutor de Python, IA e ML na ETEC (2024) e treinamentos internos de GitOps e IA.</p>
-            </div>
-          </div>
-        </div>
+        <p class="amb-desc">Em 2026, fui selecionado pra representar o Google Gemini no Centro Universitário Barão de Mauá. Minha experiência dando aula começou em 2024, quando fui instrutor de Python e IA na ETEC. Na CCM, também dei treinamentos de GitOps e CI/CD.</p>
       </div>
     </section>
 
@@ -568,7 +520,7 @@ timezone = var.shutdown_timezone
                 <span>GOOGLE FOR EDUCATION · BARÃO DE MAUÁ · 2026</span>
               </li>
               <li>
-                <strong>Autor do plugin oficial bsantos.mesh</strong>
+                <strong>Omarchy Mesh no catálogo do Omarchy</strong>
                 <span>CATÁLOGO OMARCHY · PYTHON + QML + TAILSCALE</span>
               </li>
               <li>
@@ -612,7 +564,7 @@ timezone = var.shutdown_timezone
         <div class="contact-card">
           <div class="contact-left">
             <h2>Contato</h2>
-            <p>Oportunidades em DevOps, infraestrutura e plataforma, além de colaborações open source.</p>
+            <p>Estou aberto a vagas em DevOps e infraestrutura e a colaborações em projetos open source.</p>
           </div>
 
           <div class="contact-channels">
